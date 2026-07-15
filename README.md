@@ -212,7 +212,7 @@ The application is simultaneously:
 
 There is no installation.
 
-1. Download `sententia.html`.
+1. Download Sentientia directly from [the release page](https://github.com/milanjuza/sentientia/releases/)
 2. Open it in Chrome or Edge.
 3. Link the file using the built-in save button.
 4. Start recording beliefs.
